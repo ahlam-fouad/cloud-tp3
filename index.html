@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>TP Cloud - Livre d'Or Serverless</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <h1>Livre d'Or Cloud Computing</h1>
+
+      <!-- Formulaire de saisie -->
+      <form id="message-form">
+        <input type="text" id="username" placeholder="Votre nom" required />
+        <textarea
+          id="message-text"
+          placeholder="Votre message"
+          required
+        ></textarea>
+        <button type="submit">Envoyer au Cloud</button>
+      </form>
+
+      <hr />
+
+      <!-- Affichage dynamique -->
+      <h2>Messages en temps réel</h2>
+      <div id="messages-list">
+        <!-- Les messages s'afficheront ici -->
+      </div>
+    </div>
+
+    <!-- Firebase SDK (Version modulaire) -->
+    <script type="module" src="app.js"></script>
+  </body>
+</html>
